@@ -1,6 +1,6 @@
 ---
-# Copyright (c) Ryan Johnson
 # SPDX-License-Identifier: MPL-2.0
+# SPDX-FileCopyrightText: 2026 Ryan Johnson
 
 # ----------------------------------------------------------------------------------- #
 # Project Information
@@ -24,7 +24,7 @@ repo_name: GitHub
 # Copyright
 # ----------------------------------------------------------------------------------- #
 
-copyright: Copyright (c) Ryan Johnson.<br/>Licensed under the Mozilla Public License 2.0.
+copyright: Copyright (c) 2026 Ryan Johnson.<br/>Licensed under the Mozilla Public License 2.0.
 
 # ----------------------------------------------------------------------------------- #
 # Configuration

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
-# Copyright (c) Ryan Johnson
 # SPDX-License-Identifier: MPL-2.0
+# SPDX-FileCopyrightText: 2026 Ryan Johnson
 
 # Shared helpers and defaults for the local Artifactory Docker test stack
 # (test/docker-compose.yaml).

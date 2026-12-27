@@ -1,5 +1,5 @@
-# Copyright (c) Ryan Johnson
 # SPDX-License-Identifier: MPL-2.0
+# SPDX-FileCopyrightText: 2026 Ryan Johnson
 
 # vsphere_server    = "vc01.example.com"
 # vsphere_username  = "administrator@vsphere.local"

@@ -1,5 +1,5 @@
-// Copyright (c) Ryan Johnson
 // SPDX-License-Identifier: MPL-2.0
+// SPDX-FileCopyrightText: 2026 Ryan Johnson
 
 // Package main implements a Packer post-processor plugin for uploading
 // OVA and OVF artifacts to JFrog Artifactory.

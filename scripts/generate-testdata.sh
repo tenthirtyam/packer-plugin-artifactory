@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# Copyright (c) Ryan Johnson
 # SPDX-License-Identifier: MPL-2.0
+# SPDX-FileCopyrightText: 2026 Ryan Johnson
 
 # Setup the test data for the integration tests.
 #
