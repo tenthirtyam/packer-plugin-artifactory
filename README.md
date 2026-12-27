@@ -68,7 +68,7 @@ Use of these names does not imply any affiliation with or endorsement by those o
 
 ## License
 
-Copyright © 2026 [Ryan Johnson][author].
+Copyright © [Ryan Johnson][author].
 
 Licensed under the [Mozilla Public License 2.0][license].
 
@@ -80,12 +80,12 @@ See [NOTICE][notice] for additional attribution.
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=white)][buy-me-a-coffee]
 
 [author]: https://github.com/tenthirtyam
-[packer]: https://www.packer.io/
-[documentation]: https://tenthirtyam.github.io/packer-plugin-artifactory/latest/
-[hashicorp-docs]: https://developer.hashicorp.com/packer/integrations/tenthirtyam/artifactory
-[examples]: https://github.com/tenthirtyam/packer-plugin-artifactory/tree/main/examples/
+[buy-me-a-coffee]: https://buymeacoffee.com/tenthirtyam
 [discussions]: https://github.com/tenthirtyam/packer-plugin-artifactory/discussions
+[documentation]: https://tenthirtyam.github.io/packer-plugin-artifactory/latest/
+[examples]: https://github.com/tenthirtyam/packer-plugin-artifactory/tree/main/examples/
+[hashicorp-docs]: https://developer.hashicorp.com/packer/integrations/tenthirtyam/artifactory
 [license]: LICENSE
 [notice]: NOTICE
+[packer]: https://www.packer.io/
 [sponsor]: https://github.com/sponsors/tenthirtyam
-[buy-me-a-coffee]: https://www.buymeacoffee.com/tenthirtyam
